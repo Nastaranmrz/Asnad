@@ -1,0 +1,2 @@
+﻿invoice_number,invoice_date,due_date,carrier,customer_name,customer_phone,bl_refs,weight_kg,rate_per_kg,line_amount,services_total,extra_charges,vat,total_amount,currency,status,file
+INV-3053,2026/12/04,2027/01/03,Green Way Logistics,Negin Trading,021-00002222,BL-20261201,4800,21000,100800000,100800000,800000,10160000,111760000,IRR,review,2026-12\Invoice 3053.pdf

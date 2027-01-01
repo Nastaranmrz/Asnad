@@ -1,0 +1,2 @@
+﻿bl_number,issue_date,carrier,shipper_name,shipper_phone,consignee_name,consignee_phone,origin,destination,driver_name,plate,goods_description,packages,weight_kg,total_weight_kg,receiver_name,delivery_note,status,file
+BL-20261101,2026/11/21,Arman Freight,Arin Home Appliances,09120001001,Mehregan Store,09150002001,Tehran,Mashhad,Hossein Karimi,12 B 345 - 12,Home appliances,120,3200,3200,,,auto,2026-11\Bill of lading 20261101.pdf

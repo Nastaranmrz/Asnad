@@ -1,0 +1,2 @@
+﻿bl_number,issue_date,carrier,shipper_name,shipper_phone,consignee_name,consignee_phone,origin,destination,driver_name,plate,goods_description,packages,weight_kg,total_weight_kg,receiver_name,delivery_note,status,file
+BL-20261206,2026/12/18,Parsian Transport,Pars Steel Works,09160007001,Bandar Industrial Co,09170008001,Ahvaz,Bandar Abbas,Davoud Rahimi,39 M 772 - 14,Steel pipes,64,7300,7300,,,auto,2026-12\Bill of lading 20261206.pdf

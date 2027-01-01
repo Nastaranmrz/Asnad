@@ -1,0 +1,2 @@
+﻿invoice_number,invoice_date,due_date,carrier,customer_name,customer_phone,bl_refs,weight_kg,rate_per_kg,line_amount,services_total,extra_charges,vat,total_amount,currency,status,file
+,,,,,,,9,9,0,0,,0,,IRR,review,Freight rates letter.pdf

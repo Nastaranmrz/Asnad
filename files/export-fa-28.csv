@@ -1,0 +1,2 @@
+﻿invoice_number,invoice_date,due_date,carrier,customer_name,customer_phone,bl_refs,weight_kg,rate_per_kg,line_amount,services_total,extra_charges,vat,total_amount,currency,status,file
+INV-2057,1405/09/16,1405/10/16,باربری آرمان‌ترابر,شرکت لجستیک پیشرو,021-00001111,BL-14050908,2400,19000,45600000,45600000,600000,4620000,50820000,ریال,auto,۱۴۰۵-۰۹\فاکتور 07.pdf

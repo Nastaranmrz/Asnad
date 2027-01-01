@@ -1,0 +1,2 @@
+﻿bl_number,issue_date,carrier,shipper_name,shipper_phone,consignee_name,consignee_phone,origin,destination,driver_name,plate,goods_description,packages,weight_kg,total_weight_kg,receiver_name,delivery_note,status,file
+BL-20261202,2026/12/05,Arman Freight,Pars Steel Works,09160007001,Bandar Industrial Co,09170008001,Ahvaz,Bandar Abbas,Karim Hosseini,81 T 636 - 24,Steel sheets,48,11800,11800,,,auto,2026-12\Bill of lading 20261202.pdf

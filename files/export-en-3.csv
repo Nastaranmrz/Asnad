@@ -1,0 +1,2 @@
+﻿invoice_number,invoice_date,due_date,carrier,customer_name,customer_phone,bl_refs,weight_kg,rate_per_kg,line_amount,services_total,extra_charges,vat,total_amount,currency,status,file
+INV-3058,2026/12/20,2027/01/19,Parsian Transport,Pishro Logistics,021-00001111,BL-20261206,7300,14500,105850000,105850000,1200000,10705000,117755000,IRR,auto,2026-12\Invoice 3058.pdf

@@ -1,0 +1,2 @@
+﻿bl_number,issue_date,carrier,shipper_name,shipper_phone,consignee_name,consignee_phone,origin,destination,driver_name,plate,goods_description,packages,weight_kg,total_weight_kg,receiver_name,delivery_note,status,file
+BL-20261207,2026/12/21,Green Way Logistics,Sahand Foods,09140005001,Caspian Market,09110006001,Tabriz,Rasht,Mehdi Nouri,27 J 914 - 15,Canned food,325,3900,3900,,,auto,2026-12\Bill of lading 20261207.pdf

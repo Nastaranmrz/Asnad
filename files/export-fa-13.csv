@@ -1,0 +1,2 @@
+﻿invoice_number,invoice_date,due_date,carrier,customer_name,customer_phone,bl_refs,weight_kg,rate_per_kg,line_amount,services_total,extra_charges,vat,total_amount,currency,status,file
+INV-2064,1405/10/01,1405/11/01,باربری آرمان‌ترابر,شرکت لجستیک پیشرو,021-00001111,BL-14050914,3100,26000,80600000,80600000,500000,8110000,89210000,ریال,disputed,IMG_20261226_101500.jpg

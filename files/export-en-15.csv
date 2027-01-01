@@ -1,0 +1,2 @@
+﻿bl_number,issue_date,carrier,shipper_name,shipper_phone,consignee_name,consignee_phone,origin,destination,driver_name,plate,goods_description,packages,weight_kg,total_weight_kg,receiver_name,delivery_note,status,file
+BL-20261203,2026/12/08,Parsian Transport,Kavir Ceramics,09130003001,Yazd Home Center,09130009001,Isfahan,Yazd,Reza Mousavi,63 S 507 - 13,Wall tiles,75,1800,1800,Sara Yazdani,2 boxes damaged,review,SCAN_0006.pdf

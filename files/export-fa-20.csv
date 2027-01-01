@@ -1,0 +1,2 @@
+﻿invoice_number,invoice_date,due_date,carrier,customer_name,customer_phone,bl_refs,weight_kg,rate_per_kg,line_amount,services_total,extra_charges,vat,total_amount,currency,status,file
+INV-2062,1405/09/25,1405/10/25,حمل‌ونقل پارسیان‌بار,شرکت لجستیک پیشرو,021-00001111,BL-14050912,8900,12000,106800000,106800000,700000,10750000,118250000,ریال,review,IMG_20261226_091500.jpg
